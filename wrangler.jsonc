@@ -1,0 +1,8 @@
+{
+  "name": "miniature-gp",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
