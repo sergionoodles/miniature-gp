@@ -9,7 +9,7 @@ import './hud.css'
 import './embed.css'
 import './wireframeHud.css'
 
-const UMAMI_WEBSITE_ID = '6fbaf2d2-eb38-42b0-b041-298c4e0d1bd6'
+const UMAMI_WEBSITE_ID = '7c93146d-4117-4dee-be60-229b23294a0b'
 
 appendAnalyticsScript({
   isProduction: import.meta.env.PROD,
